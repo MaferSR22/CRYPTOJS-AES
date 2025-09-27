@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Descifrado JSON con AES</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+</head>
+<body>
+
+  <script>
+    // Maria Fernanda Sandoval Romero 1909
+    // Mensaje 1 JSON 
+    let mensaje1Cifrado = "U2FsdGVkX196K/YEqrmlaawLjkyv2a5PugdGPbiRZCnL5QBkF/qsRhC1eJKMpEILH1RdjbMkriBX8sFiuNksKHgZPlNZE6XkNN62M2Qcxt/E7FzUZdYlfKgXpFsliDsMrKxaeC1z3LibYcbV/OAL5Q==";
+    let clave = "ClaveSecreta123";
+    console.log("Mensaje cifrado JSON: " + mensaje1Cifrado);
+    let mensaje1Descifrado = CryptoJS.AES.decrypt(mensaje1Cifrado, clave);
+    console.log("Mensaje descifrado con AES: " + mensaje1Descifrado.toString(CryptoJS.enc.Utf8));
+
+    // Mensaje 2 JSON
+    let mensaje2Cifrado = "U2FsdGVkX1/xN4srGzoKj9eom3hA92z2xzQxDPWqJcFtbZ4JC57vhknyxyPuKZCNwzcKE4n4gOgC5vz/pKvtS0UdVjDDEmCXuTj1RiXL20E=";
+    let clave2 = "ClaveSecreta123";
+    console.log("Mensaje cifrado dos JSON: " + mensaje2Cifrado);
+    let mensaje2Descifrado = CryptoJS.AES.decrypt(mensaje2Cifrado, clave2);
+    console.log("Mensaje descifrado dos con AES: " + mensaje2Descifrado.toString(CryptoJS.enc.Utf8));
+
+    // Mensaje 3 JSON
+    let mensaje3Cifrado = "U2FsdGVkX1+Ee/kEdu6rc8cwk0Qru+H25xMARNelfwaPep6HFHLpvdbV+lTph2V0sTwyzWsSL82pSJHBLjUaajqx0ay4xYandtmmGTiMObUyGjaX1gzxewWDe3AwBiMB79LtwP8OLdlY90rk3VUDrqfeYIBm5G339yoa8+bFHjM=";
+    let clave3 = "ClaveSecreta123";
+    console.log("Mensaje cifrado tres JSON: " + mensaje3Cifrado);
+    let mensaje3Descifrado = CryptoJS.AES.decrypt(mensaje3Cifrado, clave3);
+    console.log("Mensaje descifrado tres con AES: " + mensaje3Descifrado.toString(CryptoJS.enc.Utf8));
+
+    // Mensaje 4 JSON
+    let mensaje4Cifrado = "U2FsdGVkX18G9w0tKAlXM4Ut6r7EvrFWxdAH5d2N8hku0MG/Gxk6j8rDvBJiG8gFax2H+wpN/7jJtY/MePUwTBtmAitffkLA5z8/NDgcJs8x/0jzVe08C6KImXZw2/7HOOkr+E1svsGJdExSTGikWj9mH0l7D7Un8tqv5MIkb3U=";
+    let clave4 = "ClaveSecreta123";
+    console.log("Mensaje cifrado cuatro JSON: " + mensaje4Cifrado);
+    let mensaje4Descifrado = CryptoJS.AES.decrypt(mensaje4Cifrado, clave4);
+    console.log("Mensaje descifrado cuatro con AES: " + mensaje4Descifrado.toString(CryptoJS.enc.Utf8));
+
+    // Mensaje 5 JSON 
+    let mensaje5Cifrado = "U2FsdGVkX19OdlHBkKzwQ/Pt/Z+vAk/2ie6lqHW9uTMYMJEHzBW6hIsgdTZnywXE/1ajRDl42JSDA9UWBSLSTOvBCkUgNQNRiZRS9dyIqwg55U7Ty2As+z/I/zrn5IMM8MqICqVT+hot3r8GJvc+lwFSxixjJ5jXnhoc3I30hFQ=";
+    let clave5 = "ClaveSecreta123";
+    console.log("Mensaje cifrado cinco JSON: " + mensaje5Cifrado);
+    let mensaje5Descifrado = CryptoJS.AES.decrypt(mensaje5Cifrado, clave5);
+    console.log("Mensaje descifrado cinco con AES: " + mensaje5Descifrado.toString(CryptoJS.enc.Utf8));
+
+    </script>
+
+   </body>
+
+</html> 
+

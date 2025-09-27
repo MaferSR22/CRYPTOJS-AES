@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descifrado AES</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+</head>
+<body>
+
+    <script>
+        // Maria Fernanda Sandoval Romero 1909
+
+        // El usuario ingresa el mensaje y la clave
+        let texto_cifrado = prompt("Ingresa el mensaje cifrado");
+        let clave = prompt("Ingresa la clave");
+
+        if (!texto_cifrado || !clave){
+            alert("Tienes que ngresar el mensaje y la clave");
+        } else {
+            try {
+                let bytes = CryptoJS.AES.decrypt(texto_cifrado, clave);
+                let texto_descifrado = bytes.toString(CryptoJS.enc.Utf8);
+
+                if (!texto_descifrado) {
+                    alert("Clave incorrecta o mensaje invalido");
+                } else {
+                    alert("Texto descifrado: " + texto_descifrado);
+                    console.log("Texto descifrado: " + texto_descifrado);
+
+                    //Para descargar un archivo .JSON
+                    const datosJSON = { mensaje: texto_descifrado };
+                    const blob = new Blob([JSON.stringify(datosJSON, null, 2)], {type: "application/json" });
+                    const link = document.createElement('a');
+                    link.href = URL.createObjectURL(blob);
+                    link.download = 'output.json';
+                    link.click();
+
+                }
+
+            } catch (error){
+                alert("Error al desencriptar: " + error);
+            }
+        }
+    </script>
+    
+</body>
+</html>
+
